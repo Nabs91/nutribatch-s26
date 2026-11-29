@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T15:45:50.256627+00:00",
-  "weekLabel": "Semaine du 28 Nov. au 4 Déc. 2026",
+  "updatedAt": "2026-11-29T15:46:55.958699+00:00",
+  "weekLabel": "Semaine du 29 Nov. au 5 Déc. 2026",
   "essentialItems": [
     {
       "id": "e1",
@@ -22,8 +22,8 @@
         "store": "ALDI",
         "url": "https://www.aldi.be/fr/product/lanieres-de-boeuf-pour-wok-facon-orientale-3007532.html"
       },
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e2",
@@ -38,8 +38,8 @@
       "basePrice": 2.49,
       "scaleWithMeals": false,
       "url": "https://www.aldi.be/fr/product/tomates-mi-sechees-8619.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e4",
@@ -49,13 +49,13 @@
       "unit": "g (2 bocaux de 710 g à 0,69 €)",
       "unitLabel": "bocal de 710 g (0,69 €/pc)",
       "maxUnits": 2,
-      "unitPrice": 0.69,
+      "unitPrice": 1.49,
       "cat": "Fruits",
-      "basePrice": 1.38,
+      "basePrice": 2.98,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/pommes-golden-delicious-9171.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e5",
@@ -70,8 +70,8 @@
       "basePrice": 1.99,
       "scaleWithMeals": false,
       "url": "https://www.aldi.be/fr/product/pain-gris-tigre-9668.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e6",
@@ -93,8 +93,8 @@
         "store": "ALDI",
         "url": "https://www.aldi.be/fr/product/aiguillettes-de-poulet-0288.html"
       },
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e7",
@@ -109,8 +109,8 @@
       "basePrice": 3.19,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/filets-de-truite-fumee-6685.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e8",
@@ -125,8 +125,8 @@
       "basePrice": 5.97,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/salade-au-thon-8947.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e9",
@@ -148,8 +148,8 @@
         "store": "ALDI",
         "url": "https://www.aldi.be/fr/product/oeufs-de-poules-elevees-au-sol-3002727.html"
       },
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e10",
@@ -164,8 +164,8 @@
       "basePrice": 1.78,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/frites-sticks-naturel-6447.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e11",
@@ -180,7 +180,7 @@
       "basePrice": 2.5,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/carottes-8275.html",
-      "lastVerified": "2026-11-28",
+      "lastVerified": "2026-11-29",
       "validUntil": "2026-12-01"
     },
     {
@@ -196,8 +196,8 @@
       "basePrice": 1.99,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/poivrons-rouges-9180.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e13",
@@ -212,8 +212,8 @@
       "basePrice": 0.99,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/carottes-8275.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e14",
@@ -228,8 +228,8 @@
       "basePrice": 0.99,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/champignons-fins-6260.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e15",
@@ -244,8 +244,8 @@
       "basePrice": 1.98,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/brocoli-6255.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e16",
@@ -260,8 +260,8 @@
       "basePrice": 5.98,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/melange-de-champignons-coupes-8593.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e17",
@@ -283,8 +283,8 @@
         "store": "ALDI",
         "url": "https://www.aldi.be/fr/product/des-de-tomates-1897.html"
       },
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e18",
@@ -299,8 +299,8 @@
       "basePrice": 1.09,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/epinards-en-branches-3002378.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e19",
@@ -315,8 +315,8 @@
       "basePrice": 1.99,
       "scaleWithMeals": false,
       "url": "https://www.aldi.be/fr/product/salade-au-thon-8947.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e20",
@@ -326,9 +326,9 @@
       "unit": "g (1 filet de 2,5 kg)",
       "unitLabel": "filet (2,5 kg)",
       "maxUnits": 1,
-      "unitPrice": 2.47,
+      "unitPrice": 1.49,
       "cat": "Féculents 25%",
-      "basePrice": 2.47,
+      "basePrice": 1.49,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/pommes-golden-delicious-9171.html",
       "smallVariant": {
@@ -338,8 +338,8 @@
         "store": "ALDI",
         "url": "https://www.aldi.be/fr/product/petites-pommes-de-terre-cuites-6627.html"
       },
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e21",
@@ -354,8 +354,8 @@
       "basePrice": 1.79,
       "scaleWithMeals": false,
       "url": "https://www.aldi.be/fr/product/riz-basmati-3011332.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e22",
@@ -370,8 +370,8 @@
       "basePrice": 2.99,
       "scaleWithMeals": false,
       "url": "https://www.aldi.be/fr/product/plat-complet-5339.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e23",
@@ -381,13 +381,13 @@
       "unit": "g (1 sachet de 2 kg)",
       "unitLabel": "sachet (2 kg)",
       "maxUnits": 1,
-      "unitPrice": 2.09,
+      "unitPrice": 1.49,
       "cat": "Fruits",
-      "basePrice": 2.09,
+      "basePrice": 1.49,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/pommes-golden-delicious-9171.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e24",
@@ -402,8 +402,8 @@
       "basePrice": 0.99,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/bananes-bio-fairtrade-9214.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     },
     {
       "id": "e25",
@@ -418,10 +418,10 @@
       "basePrice": 1.5,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/poires-conference-8144.html",
-      "lastVerified": "2026-11-28",
-      "validUntil": "2026-11-28"
+      "lastVerified": "2026-11-29",
+      "validUntil": "2026-12-05"
     }
   ],
   "extraPromos": [],
-  "lastDailyCheck": "28/11/2026"
+  "lastDailyCheck": "29/11/2026"
 }
