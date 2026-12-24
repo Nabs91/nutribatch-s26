@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T14:12:57.879743+00:00",
-  "weekLabel": "Semaine du 23 Déc. au 29 Déc. 2026",
+  "updatedAt": "2026-12-24T14:14:45.308601+00:00",
+  "weekLabel": "Semaine du 24 Déc. au 30 Déc. 2026",
   "essentialItems": [
     {
       "id": "e1",
@@ -22,7 +22,7 @@
         "store": "ALDI",
         "url": "https://www.aldi.be/fr/product/lanieres-de-boeuf-pour-wok-facon-orientale-3007532.html"
       },
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -38,7 +38,7 @@
       "basePrice": 2.99,
       "scaleWithMeals": false,
       "url": "https://www.aldi.be/fr/product/tomates-bonbon-9215.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -54,7 +54,7 @@
       "basePrice": 2.98,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/pommes-golden-delicious-9171.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -70,7 +70,7 @@
       "basePrice": 1.99,
       "scaleWithMeals": false,
       "url": "https://www.aldi.be/fr/product/pain-gris-tigre-9668.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -93,7 +93,7 @@
         "store": "ALDI",
         "url": "https://www.aldi.be/fr/product/aiguillettes-de-poulet-0288.html"
       },
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -109,7 +109,7 @@
       "basePrice": 3.19,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/filets-de-truite-fumee-6685.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -125,7 +125,7 @@
       "basePrice": 5.97,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/salade-au-thon-8947.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -148,7 +148,7 @@
         "store": "ALDI",
         "url": "https://www.aldi.be/fr/product/oeufs-de-poules-elevees-au-sol-3002727.html"
       },
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -164,7 +164,7 @@
       "basePrice": 1.9,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/frites-sticks-naturel-6447.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -180,7 +180,7 @@
       "basePrice": 2.5,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/carottes-8275.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-29"
     },
     {
@@ -196,7 +196,7 @@
       "basePrice": 1.99,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/poivrons-rouges-9180.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -212,7 +212,7 @@
       "basePrice": 0.99,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/carottes-8275.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -228,7 +228,7 @@
       "basePrice": 0.99,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/champignons-fins-6260.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -244,7 +244,7 @@
       "basePrice": 1.98,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/brocoli-6255.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -260,7 +260,7 @@
       "basePrice": 0.78,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/aliment-pour-chiens-en-barquette-en-aluminium-150-g-8777.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -283,7 +283,7 @@
         "store": "ALDI",
         "url": "https://www.aldi.be/fr/product/des-de-tomates-1897.html"
       },
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -299,7 +299,7 @@
       "basePrice": 1.09,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/epinards-en-branches-3002378.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -315,7 +315,7 @@
       "basePrice": 1.99,
       "scaleWithMeals": false,
       "url": "https://www.aldi.be/fr/product/salade-au-thon-8947.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -338,7 +338,7 @@
         "store": "ALDI",
         "url": "https://www.aldi.be/fr/product/petites-pommes-de-terre-cuites-6627.html"
       },
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -354,7 +354,7 @@
       "basePrice": 1.79,
       "scaleWithMeals": false,
       "url": "https://www.aldi.be/fr/product/riz-basmati-3011332.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -370,7 +370,7 @@
       "basePrice": 2.99,
       "scaleWithMeals": false,
       "url": "https://www.aldi.be/fr/product/plat-complet-5339.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -386,7 +386,7 @@
       "basePrice": 1.49,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/pommes-golden-delicious-9171.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -402,7 +402,7 @@
       "basePrice": 0.99,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/bananes-bio-fairtrade-9214.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     },
     {
@@ -418,10 +418,10 @@
       "basePrice": 1.5,
       "scaleWithMeals": true,
       "url": "https://www.aldi.be/fr/product/poires-conference-8144.html",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "validUntil": "2026-12-26"
     }
   ],
   "extraPromos": [],
-  "lastDailyCheck": "23/12/2026"
+  "lastDailyCheck": "24/12/2026"
 }
